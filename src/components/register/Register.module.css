@@ -1,0 +1,13 @@
+
+
+.formContent{
+    display:flex;
+    flex-direction : column;
+    gap:10px;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    width: 350px;
+    background-color: gainsboro;
+}
+
